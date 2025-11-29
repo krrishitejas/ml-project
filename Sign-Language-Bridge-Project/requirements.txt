@@ -1,0 +1,8 @@
+torch
+transformers
+opencv-python
+mediapipe
+numpy
+accelerate
+scikit-learn
+scipy
